@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: npm ci
-      - uses: supercov/mutation-testing@v1
+      - uses: supercorp-ai/supercov-mutation-testing@v1
         with:
           command: npm test
 ```
